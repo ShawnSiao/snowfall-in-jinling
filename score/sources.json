@@ -1,0 +1,354 @@
+{
+  "license": "CC0 1.0",
+  "instrument_source": "Versilian Studios Chamber Orchestra 2 Community Edition",
+  "license_url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE",
+  "instruments": {
+    "V-VlnEns_susVib_C4_v2.wav": {
+      "rel": "Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav",
+      "sha1_git": "1c8e05059b270f870342a03e19b93882d6dd1e1b",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v2.wav",
+      "sha256": "5857387b40c412f756ef281c1171247664432a4e5078c98142d595d15cd92ef9"
+    },
+    "V-VlnEns_susVib_E4_v2.wav": {
+      "rel": "Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav",
+      "sha1_git": "2c33cc296b9b3654fd08fc9e9887042eabee738d",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_E4_v2.wav",
+      "sha256": "030c09a631ebbc7304fc0b47bb5c346cd646e7451d9fdc531870f2534c60d9e9"
+    },
+    "V-VlnEns_susVib_G4_v2.wav": {
+      "rel": "Strings/Violin Section/susVib/VlnEns_susVib_G4_v2.wav",
+      "sha1_git": "c36674326c6d0b6ae8bf5d20b52b6ddd005719bb",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_G4_v2.wav",
+      "sha256": "a1d6d5a0397541692e2f88a0cd9820eabe90407784ee631aa3bfa74772637a65"
+    },
+    "a-ViolaEns_susvib_A3_v1_1.wav": {
+      "rel": "Strings/Viola Section/susvib/ViolaEns_susvib_A3_v1_1.wav",
+      "sha1_git": "a57d0e5e328257ef14a3dd09b1debea045671527",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_A3_v1_1.wav",
+      "sha256": "7cea6482a8f67536e3108f01b688d54d198e5820ffcd0ac5a49652d38f6ec065"
+    },
+    "a-ViolaEns_susvib_B2_v1_1.wav": {
+      "rel": "Strings/Viola Section/susvib/ViolaEns_susvib_B2_v1_1.wav",
+      "sha1_git": "86e2428bca77c49d795e5e3d5be7dd9b022fce65",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_B2_v1_1.wav",
+      "sha256": "ad96d747c5125adec8f069c49091ee3ba937efd4a5b909d3c4938f17e3c8513d"
+    },
+    "a-ViolaEns_susvib_F3_v1_1.wav": {
+      "rel": "Strings/Viola Section/susvib/ViolaEns_susvib_F3_v1_1.wav",
+      "sha1_git": "f9e0fa27802046cf9ed1e6b5625b6a815b3c09e8",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_F3_v1_1.wav",
+      "sha256": "7a37f00ecb58fcaa5c32427a5ffb30950787b40c247409a8e18cfe0880955fd8"
+    },
+    "a-ViolaEns_susvib_G2_v1_1.wav": {
+      "rel": "Strings/Viola Section/susvib/ViolaEns_susvib_G2_v1_1.wav",
+      "sha1_git": "7c6dbafbe1f5de539b5861515f1bf39987e354cb",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_G2_v1_1.wav",
+      "sha256": "557c2e033951015c30765bf18266bce0dd0412e3ca646dd1a225c32422c60662"
+    },
+    "c-susvib_B1_v1_1.wav": {
+      "rel": "Strings/Cello Section/susvib/susvib_B1_v1_1.wav",
+      "sha1_git": "d6a4a2d1a688c6ccb4e1e1a56b878c9c93df468b",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_B1_v1_1.wav",
+      "sha256": "4f95c087c4b8d87ee591e9d39c3c9caf085c6f1b9125eac3ca9e4e637da628ee"
+    },
+    "c-susvib_C1_v1_1.wav": {
+      "rel": "Strings/Cello Section/susvib/susvib_C1_v1_1.wav",
+      "sha1_git": "ff87d1ae488d87189f33a0d18550d3bcde012f3d",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_C1_v1_1.wav",
+      "sha256": "abdcea431f384e135c469b0f3e4ac2a437f282f521dc5bcbe22abc221536e8de"
+    },
+    "c-susvib_D2_v1_1.wav": {
+      "rel": "Strings/Cello Section/susvib/susvib_D2_v1_1.wav",
+      "sha1_git": "8076f809d4f6a8057f3835e12d22751a25e39252",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_D2_v1_1.wav",
+      "sha256": "e8640dec9febc6e39fcf06b19d2c95a85d5ff8c38f13c9879e69f551eaf38ab8"
+    },
+    "c-susvib_E1_v1_1.wav": {
+      "rel": "Strings/Cello Section/susvib/susvib_E1_v1_1.wav",
+      "sha1_git": "fcd27d29a8c0d520539cef6aad659bf9006ae730",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_E1_v1_1.wav",
+      "sha256": "de31a61b02d4e1d5a79b8bc432b0f35fe2e434290ad34402cc0f2dd7dc278cde"
+    },
+    "c-susvib_G1_v1_1.wav": {
+      "rel": "Strings/Cello Section/susvib/susvib_G1_v1_1.wav",
+      "sha1_git": "42a2731d11a4749c3026f0618e21a8c9370c2024",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_G1_v1_1.wav",
+      "sha256": "9e5d24e8e28d6c7f650f9bb2b33d43c13e341a8bd33124c64e23881378b181ba"
+    },
+    "f-LDFlute_susvib_A3_v1_1.wav": {
+      "rel": "Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav",
+      "sha1_git": "1e8972d4e28dbf8b48e348b93c7862f29b0edfab",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav",
+      "sha256": "4ea04a7a2ba152752e1b475798619a62f2546f54972caa6ddcd88f29a2046c81"
+    },
+    "f-LDFlute_susvib_A4_v1_1.wav": {
+      "rel": "Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav",
+      "sha1_git": "1202232193c565a79618a1696913714e9fe1ad20",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav",
+      "sha256": "cf3c1c30943b8b8ef8b5b9ced89430c014987a037204098d002f86e424391ba9"
+    },
+    "f-LDFlute_susvib_C4_v1_1.wav": {
+      "rel": "Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav",
+      "sha1_git": "7be22f8b86e5dc405a10f51dd71d44712d23c9aa",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav",
+      "sha256": "e88a0ff35e6b8c29fd88bc778a4c817d955b2c3a2934def97a7d093b72e2ae97"
+    },
+    "f-LDFlute_susvib_E3_v1_1.wav": {
+      "rel": "Woodwinds/Flute/susvib/LDFlute_susvib_E3_v1_1.wav",
+      "sha1_git": "ee1008bf0f9dde16d2c584b0cca67fc79889d298",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susvib/LDFlute_susvib_E3_v1_1.wav",
+      "sha256": "831386b21a704a5fccf204b18a536d638ea191f1b56662200192241215e21abd"
+    },
+    "f-LDFlute_susvib_E4_v1_1.wav": {
+      "rel": "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav",
+      "sha1_git": "19c052eab97d1e823fd7d8344c05d94dc7dd4733",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav",
+      "sha256": "83d4eed0c54ebfe25fe9dfb0475fb90a88a43d11777bc2afac879b8b695e494c"
+    },
+    "h-KSHarp_A2_mf.wav": {
+      "rel": "Strings/Harp/KSHarp_A2_mf.wav",
+      "sha1_git": "265383d75cb23b2882ca297e6c50908e3ec8247a",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_A2_mf.wav",
+      "sha256": "1df9f4d138ca3931fcb458bcdf01304cadf2e5f4eef67bbc17b0e42c0e60fce6"
+    },
+    "h-KSHarp_A4_mf.wav": {
+      "rel": "Strings/Harp/KSHarp_A4_mf.wav",
+      "sha1_git": "acbece38a84e886cb5516e0f29d6ff5d38900fe1",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_A4_mf.wav",
+      "sha256": "3665f3975cad4a33f46784aa4f896f4b4319ba2b7831e892d975bc38c9f09f23"
+    },
+    "h-KSHarp_B3_mf.wav": {
+      "rel": "Strings/Harp/KSHarp_B3_mf.wav",
+      "sha1_git": "8d06cd55bc871d19f25a2bb1b56c7a567aabbc6b",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_B3_mf.wav",
+      "sha256": "f6f71be8c640822ef48a448b245585659acdfcc7ed5774e10f37be2fc02fcab4"
+    },
+    "h-KSHarp_C5_mf.wav": {
+      "rel": "Strings/Harp/KSHarp_C5_mf.wav",
+      "sha1_git": "748b4b1366616972c2a22e81fc48a86178801c45",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_C5_mf.wav",
+      "sha256": "7c8b862f6fd3f1442ed87537af976d84bda8c05a5b4900e8907d570b5202a517"
+    },
+    "h-KSHarp_D4_mf.wav": {
+      "rel": "Strings/Harp/KSHarp_D4_mf.wav",
+      "sha1_git": "342eec5072e2c0a7fb7cb03b6f5b46d84ed6ac69",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_D4_mf.wav",
+      "sha256": "ebfde8aab4411019e37e3426f4dd88d6a52a38c2d0261d7f10ec63d8ff584dc7"
+    },
+    "h-KSHarp_E3_mf.wav": {
+      "rel": "Strings/Harp/KSHarp_E3_mf.wav",
+      "sha1_git": "5c6c7410ae0ff7800214931f9db9a7f52db5987e",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_E3_mf.wav",
+      "sha256": "aafa9d41ec0f77da8f2891055af8b3f9557e0ba1f1df93d53ae6e1fda07afae5"
+    },
+    "h-KSHarp_F4_mf.wav": {
+      "rel": "Strings/Harp/KSHarp_F4_mf.wav",
+      "sha1_git": "a1966639b165b623ac533270d616814cbc5389ef",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_F4_mf.wav",
+      "sha256": "db27ebbb37334c10e06f2ae63f4d9ff555e4d11704fcc6f0bcf503863867e577"
+    },
+    "h-KSHarp_G3_mf.wav": {
+      "rel": "Strings/Harp/KSHarp_G3_mf.wav",
+      "sha1_git": "a2f7fcc2bce81d039d9c0c529a94159f589f36e1",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_G3_mf.wav",
+      "sha256": "62600eb1b37bc2829ca65351f7ca7e506c9ae472abd5bea0765a8b8fa7df2772"
+    },
+    "h-KSHarp_G5_mf.wav": {
+      "rel": "Strings/Harp/KSHarp_G5_mf.wav",
+      "sha1_git": "8e3593345c95368ae9d74591c1046d21de6a8e60",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Harp/KSHarp_G5_mf.wav",
+      "sha256": "f2004dfc617997fbabc6f849add2af06f4f859361c44a8fca0f993dc7f999540"
+    },
+    "p-Player_dyn1_rr1_010.wav": {
+      "rel": "Keys/Upright Piano/Player_dyn1_rr1_010.wav",
+      "sha1_git": "2b3b3f25903ed087eb334d985a0b25f4bbd510d4",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Piano/Player_dyn1_rr1_010.wav",
+      "sha256": "6bdbe8457f7b921ddfd2456aa5dd5932e60a687ca6fb255b3b80ffc6eecbd199"
+    },
+    "p-Player_dyn1_rr1_012.wav": {
+      "rel": "Keys/Upright Piano/Player_dyn1_rr1_012.wav",
+      "sha1_git": "5942615eb10199382e44c0e052ebb7885b167f53",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Piano/Player_dyn1_rr1_012.wav",
+      "sha256": "16be23a8378185f1b392600d3fa800a206945543866548640f7573534f76faf2"
+    },
+    "p-Player_dyn1_rr1_014.wav": {
+      "rel": "Keys/Upright Piano/Player_dyn1_rr1_014.wav",
+      "sha1_git": "30127aa63c8342a363b9a13b8052a3428d3bb046",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Piano/Player_dyn1_rr1_014.wav",
+      "sha256": "f3d00b63bb178680fdd4d9ed7ea43d1df1cf29e00b567ccb022c2bd411a20607"
+    },
+    "p-Player_dyn1_rr1_016.wav": {
+      "rel": "Keys/Upright Piano/Player_dyn1_rr1_016.wav",
+      "sha1_git": "480e9d56f8cfaefde9be4a7f9bde2b01ac3d100f",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Piano/Player_dyn1_rr1_016.wav",
+      "sha256": "f1a3a542cf70a13aa865ce130d50d72cd735449e605d1c5a45dc06b5a60b27fd"
+    },
+    "p-Player_dyn1_rr1_018.wav": {
+      "rel": "Keys/Upright Piano/Player_dyn1_rr1_018.wav",
+      "sha1_git": "90745e10b1d8774db29a9817a218277102cd998b",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Piano/Player_dyn1_rr1_018.wav",
+      "sha256": "01387cb5318c5abf11410ae8e2f4ef6aa83ec03254b4bccfe865aba262a2e412"
+    },
+    "p-Player_dyn1_rr1_020.wav": {
+      "rel": "Keys/Upright Piano/Player_dyn1_rr1_020.wav",
+      "sha1_git": "084b3f131592beecd311b309e6c5f42190653f4f",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Piano/Player_dyn1_rr1_020.wav",
+      "sha256": "08242e8d1c865c8cdc794cc7921d3d9663bedb5a12bfefe0de13aaa86fd23133"
+    },
+    "p-Player_dyn1_rr1_022.wav": {
+      "rel": "Keys/Upright Piano/Player_dyn1_rr1_022.wav",
+      "sha1_git": "a4238a2d033e560225a1b3d9d3fa1eef9c21ac50",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Piano/Player_dyn1_rr1_022.wav",
+      "sha256": "660e57ad8fd868ed9c56fe36e4862a6aff1cb65b7838a568d4c4f2f0865ad1ab"
+    },
+    "p-Player_dyn1_rr1_024.wav": {
+      "rel": "Keys/Upright Piano/Player_dyn1_rr1_024.wav",
+      "sha1_git": "6350b1cf0a614fe0920ad212e807d4575fcf71bd",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Piano/Player_dyn1_rr1_024.wav",
+      "sha256": "916c3ec2d61fb421e74fb4866ef75d3ef17e9d88e9dc858da24159846489d33f"
+    },
+    "p-Player_dyn1_rr1_026.wav": {
+      "rel": "Keys/Upright Piano/Player_dyn1_rr1_026.wav",
+      "sha1_git": "9a6cd6b879752f747e136ee001e7f1b78b40dc9c",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Piano/Player_dyn1_rr1_026.wav",
+      "sha256": "254be5d34270e5eb78bbda3f7425c3e82b9596845db2c065b13179f23c23196b"
+    },
+    "v-VlnEns_susVib_A3_v1.wav": {
+      "rel": "Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav",
+      "sha1_git": "ec84b89a4b93ecdc7e23d0c023b897b6f151bca7",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_A3_v1.wav",
+      "sha256": "72817a53dfd2eb61eca94658c14e1cab6017629ca2f27bab8e394c6675bfaad7"
+    },
+    "v-VlnEns_susVib_C4_v1.wav": {
+      "rel": "Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav",
+      "sha1_git": "6d81fcafba04ca992a8b85665a56e60337929ce0",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v1.wav",
+      "sha256": "c07edd5b2119fa1da2207aba996961b50dd616f69bbcf2300ab271bc6c16239f"
+    },
+    "v-VlnEns_susVib_D3_v1.wav": {
+      "rel": "Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav",
+      "sha1_git": "e47f9a53d487475fb049039ca7846e11c1ff830a",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_D3_v1.wav",
+      "sha256": "583e660bc5daa4e094aef5fc014fbb92751040be8741ed7a16847306a1fe0a99"
+    },
+    "v-VlnEns_susVib_Fs3_v1.wav": {
+      "rel": "Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav",
+      "sha1_git": "996ca7e6b1d9541d2f2fd7f53ba88294693893e7",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_F%233_v1.wav",
+      "sha256": "8dc13d197373f0d1fe1b0744de57796800bde372906d3667398c55d473a383ea"
+    },
+    "z-ViolaEns_pizz_B2_v1_rr1.wav": {
+      "rel": "Strings/Viola Section/pizz/ViolaEns_pizz_B2_v1_rr1.wav",
+      "sha1_git": "cb78e06a28de6cef9418c397ad888c9c0c08d44e",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/pizz/ViolaEns_pizz_B2_v1_rr1.wav",
+      "sha256": "3114d2e9350a71196602d4fa7887b7cb4e4d8b3a01c4ee8d43394f22272a49e2"
+    },
+    "z-ViolaEns_pizz_D3_v1_rr1.wav": {
+      "rel": "Strings/Viola Section/pizz/ViolaEns_pizz_D3_v1_rr1.wav",
+      "sha1_git": "215c51dec2a5a182f19c652e82a5f7214f964f0d",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/pizz/ViolaEns_pizz_D3_v1_rr1.wav",
+      "sha256": "411baec47dcad3627ec9f774e8a78c0a6c39ff8ec7a16fec9bbd4039b85ad765"
+    },
+    "z-ViolaEns_pizz_F3_v1_rr1.wav": {
+      "rel": "Strings/Viola Section/pizz/ViolaEns_pizz_F3_v1_rr1.wav",
+      "sha1_git": "410d464cf9c4aaba28bc8f03209ff1381fb1122f",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/pizz/ViolaEns_pizz_F3_v1_rr1.wav",
+      "sha256": "7ff4e7d2c5d311577ec4ee301248dc25464a5f971b3c31436134ebe8e8134c38"
+    },
+    "z-ViolaEns_pizz_G2_v1_rr1.wav": {
+      "rel": "Strings/Viola Section/pizz/ViolaEns_pizz_G2_v1_rr1.wav",
+      "sha1_git": "c6f1fcf03c6e58a8271de5241f9ebba587fde53f",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/pizz/ViolaEns_pizz_G2_v1_rr1.wav",
+      "sha256": "ca80be7af88078d7f241020bb31a4cb0da4856e9bdd7d0b9d3a61f7549024855"
+    },
+    "p-Player_dyn1_rr1_028.wav": {
+      "rel": "Keys/Upright Piano/Player_dyn1_rr1_028.wav",
+      "sha1_git": "c371f48ff5e5a675a0d91d0e7060e79322adfc2e",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Keys/Upright%20Piano/Player_dyn1_rr1_028.wav",
+      "sha256": "a9fbd1af0703b294d3267f8f88fca4b4366e3b772f7d780acf2de1cbf2056355"
+    },
+    "c-susvib_F2_v1_1.wav": {
+      "rel": "Strings/Cello Section/susvib/susvib_F2_v1_1.wav",
+      "sha1_git": "78f52c49ddc8a357657d92b05cd89f15beb6c717",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_F2_v1_1.wav",
+      "sha256": "162054eab4ba118924f8f8986cf1b17ccfd65211d1945743ffbae30b4953f901"
+    },
+    "c-susvib_A2_v1_1.wav": {
+      "rel": "Strings/Cello Section/susvib/susvib_A2_v1_1.wav",
+      "sha1_git": "76df6b474aff133b2ac9d96bf2466cb6fd865c72",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_A2_v1_1.wav",
+      "sha256": "c97a003184fdcb153d6b6c0bae8d82a90592a1b04b06bd7caaeda8b9776d5284"
+    },
+    "c-susvib_C3_v1_1.wav": {
+      "rel": "Strings/Cello Section/susvib/susvib_C3_v1_1.wav",
+      "sha1_git": "73ccb5dc2cc2a07926a1c41aa3c5621b19f420bf",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Cello%20Section/susvib/susvib_C3_v1_1.wav",
+      "sha256": "a614ee7ca821b44660236e47b89620cf914ec6ad27a99bc0d9764f47dbe512e1"
+    },
+    "a-ViolaEns_susvib_D3_v1_1.wav": {
+      "rel": "Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav",
+      "sha1_git": "9a3a65b93d871964a666d6a86deec4d29425d828",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Viola%20Section/susvib/ViolaEns_susvib_D3_v1_1.wav",
+      "sha256": "61ab4cfc0ea90c683433a7c50b3bb4fa86a81c9d4854589562707d54ed028349"
+    },
+    "v-VlnEns_susVib_E4_v1.wav": {
+      "rel": "Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav",
+      "sha1_git": "838b43d3c9e763898817869d411ab26463b7464f",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_E4_v1.wav",
+      "sha256": "787fb4bcfb47d5c88ee1573c8db15f32d345386301be4a8eea6a825847413ae2"
+    },
+    "v-VlnEns_susVib_G4_v1.wav": {
+      "rel": "Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav",
+      "sha1_git": "81d3994ebbf467cbbc88bb2d2ad0dd94d96e7e04",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_G4_v1.wav",
+      "sha256": "ed2a89cf254432d2af073699fa43ebfa16cfbc5552c7fc964a184fc434eaaa39"
+    },
+    "v-VlnEns_susVib_B4_v1.wav": {
+      "rel": "Strings/Violin Section/susVib/VlnEns_susVib_B4_v1.wav",
+      "sha1_git": "8e22cb66ba5bccb4df68decf98139b3008733e8a",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_B4_v1.wav",
+      "sha256": "ec4cea41ac77f251bf5f4158fe9cbeeae13755e3785106e505808de18fdddc0d"
+    },
+    "v-VlnEns_susVib_D5_v1.wav": {
+      "rel": "Strings/Violin Section/susVib/VlnEns_susVib_D5_v1.wav",
+      "sha1_git": "fa455a7f8fe8c5c00b36c8e131bbc340204ae1c8",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_D5_v1.wav",
+      "sha256": "f8d870457826c94270b9c3ead8e8ec02cb7e6c4a3481cded055641b7fab7df62"
+    },
+    "V-VlnEns_susVib_A3_v2.wav": {
+      "rel": "Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav",
+      "sha1_git": "401653718e521b65712da594a53d22184f4a207a",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_A3_v2.wav",
+      "sha256": "3fc4a9e22037643fce11e755da72c61c664893f83e637c24a7b5c2d3824ab986"
+    },
+    "V-VlnEns_susVib_B4_v2.wav": {
+      "rel": "Strings/Violin Section/susVib/VlnEns_susVib_B4_v2.wav",
+      "sha1_git": "598c11bd6fb25e33c599836428e03336ad5a5031",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_B4_v2.wav",
+      "sha256": "bdb85532f47e4ebd681f9617a415116e7e5aeb786dce2eeab5ab9b93c1b31644"
+    },
+    "V-VlnEns_susVib_D5_v2.wav": {
+      "rel": "Strings/Violin Section/susVib/VlnEns_susVib_D5_v2.wav",
+      "sha1_git": "804a72a49c07eed754e377b354f8e54a4805476d",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Strings/Violin%20Section/susVib/VlnEns_susVib_D5_v2.wav",
+      "sha256": "0c2ca9de723bed0a0968e32126b934f778cd678b367a29e7fde91004daf84daf"
+    },
+    "f-LDFlute_susvib_C5_v1_1.wav": {
+      "rel": "Woodwinds/Flute/susvib/LDFlute_susvib_C5_v1_1.wav",
+      "sha1_git": "5dc3e06072700651fe1844aafd304633692c6e97",
+      "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/440300901dfe9275fd84e0b7763af1f8443ae62e/Woodwinds/Flute/susvib/LDFlute_susvib_C5_v1_1.wav",
+      "sha256": "ecb78c59069866ea7c3327594851827cd2f50c5d411aad422269a88e53614fbe"
+    }
+  },
+  "field": {
+    "water.mp3": {
+      "author": "RandomMind",
+      "source": "https://opengameart.org/content/sea-and-river-wave-sounds",
+      "url": "https://opengameart.org/sites/default/files/VistulaShort_0.mp3",
+      "prefix_bytes": 3000000,
+      "sha256": "324c4a3668e07928af882aad273e22ca991d64d70c6f925f14440f6da76a6158"
+    }
+  },
+  "checked_on": "2026-12-26",
+  "reuse": "Original VSCO notes and RandomMind river recordings accompany new synthesized wind, paper, bronze and drum textures."
+}
