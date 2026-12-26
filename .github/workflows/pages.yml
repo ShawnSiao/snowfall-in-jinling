@@ -33,6 +33,24 @@ jobs:
           if grep -q 'src="film.mp4"' site/index.html; then test -s site/film.mp4; fi
           cp PROMPT.md site/prompt.txt
           cp CREDITS.md site/credits.txt
+      - name: Serve the fallback MP4 on demand
+        shell: python
+        run: |
+          import base64
+          from pathlib import Path
+
+          page = Path("site/index.html")
+          html = page.read_bytes()
+          # The offline edition embeds the movie. The player already uses
+          # the download link when WebGL is unavailable.
+          prefix, tail = html.split(b'"film":"')
+          encoded, suffix = tail.split(b'"', 1)
+          clip = base64.b64decode(encoded, validate=True)
+          assert clip[4:8] == b"ftyp"
+          name = "Snowfall-in-Jinling-HD.mp4"
+          assert f'href="{name}"'.encode() in html
+          (page.parent / name).write_bytes(clip)
+          page.write_bytes(prefix + b'"film":null' + suffix)
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
